@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Expense Tracker</h1>
+
+    <input id="titleInput" placeholder="Title">
+    <input id="amountInput" type="number" placeholder="Amount">
+
+    <select id="typeSelect">
+      <option value="income">Income</option>
+      <option value="expense">Expense</option>
+    </select>
+
+    <button id="addBtn">Add</button>
+
+    <div class="balance">
+      Balance: ₹<span id="balance">0</span>
+    </div>
+
+    <ul id="expenseList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
